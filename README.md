@@ -21,6 +21,28 @@ Database dibuat otomatis di `data/wedlify.db`. Untuk mengulang dari keadaan awal
 | `npm run build` lalu `npm start` | Menjalankan versi produksi |
 | `npm run lint` | Pemeriksaan tipe TypeScript |
 
+## Pengujian otomatis Cypress
+
+Jalankan server aplikasi di terminal pertama:
+
+```bash
+npm run dev
+```
+
+Di terminal kedua, buka Cypress dalam mode interaktif atau jalankan test tanpa UI:
+
+```bash
+npm run cypress:open
+npm run cypress:run
+```
+
+Cypress memakai `http://localhost:3000` secara default. Untuk server di alamat lain,
+atur `CYPRESS_BASE_URL`, misalnya `CYPRESS_BASE_URL=http://localhost:4000 npm run cypress:run`.
+Test end-to-end ada di `cypress/e2e/`. Screenshot dibuat untuk setiap test yang berhasil
+di `cypress/screenshots/`; test yang gagal juga otomatis di-screenshot. Video direkam
+saat memakai `npm run cypress:run` dan disimpan di `cypress/videos/` (mode `cypress:open`
+tidak merekam video).
+
 ## Akun
 
 | Role | Cara masuk |
