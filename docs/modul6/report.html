@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Laporan Modul 6 - Wedlify</title>
+  <style>
+    @page { size: A4; margin: 14mm; }
+    body { font-family: Arial, sans-serif; color: #1f2937; font-size: 11pt; line-height: 1.45; }
+    h1 { color: #1e3a8a; font-size: 22pt; margin: 0 0 4mm; }
+    h2 { color: #1e3a8a; font-size: 15pt; margin: 8mm 0 3mm; border-bottom: 1px solid #d1d5db; padding-bottom: 2mm; }
+    h3 { color: #374151; font-size: 12pt; margin: 5mm 0 2mm; }
+    .header { text-align: center; border-bottom: 3px solid #2563eb; padding-bottom: 5mm; margin-bottom: 7mm; }
+    .header p { margin: 1mm 0; }
+    .meta { width: 100%; border-collapse: collapse; margin: 4mm 0; }
+    .meta td { border: 1px solid #d1d5db; padding: 2.5mm; }
+    .meta td:first-child { width: 34%; background: #eff6ff; font-weight: bold; }
+    table.results { width: 100%; border-collapse: collapse; margin: 3mm 0; }
+    table.results th, table.results td { border: 1px solid #cbd5e1; padding: 2mm; text-align: left; }
+    table.results th { background: #1e3a8a; color: white; }
+    table.results tr:nth-child(even) td { background: #f8fafc; }
+    ul { margin-top: 1mm; }
+    li { margin-bottom: 1.5mm; }
+    .box { background: #eff6ff; border-left: 4px solid #2563eb; padding: 3mm 4mm; margin: 3mm 0; }
+    .warning { background: #fff7ed; border-left: 4px solid #ea580c; padding: 3mm 4mm; margin: 3mm 0; }
+    .screenshots { page-break-before: always; }
+    img { max-width: 100%; border: 1px solid #cbd5e1; display: block; margin: 3mm auto; }
+    .evidence { text-align: center; color: #64748b; font-size: 9pt; margin-top: 1mm; }
+    .page-break { page-break-before: always; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Non-Functional Testing</h1>
+    <p><b>Module 6 - Software Quality Assurance</b></p>
+    <p>Universitas Muhammadiyah Malang</p>
+  </div>
+
+  <h2>Identitas Pengujian</h2>
+  <table class="meta">
+    <tr><td>Nama / NIM</td><td>Bagas Satria Fernanda / 202310370311108</td></tr>
+    <tr><td>Nama Aplikasi</td><td>Wedlify</td></tr>
+    <tr><td>Jenis Proyek</td><td>Web-Based Project</td></tr>
+    <tr><td>Alat Pengujian</td><td>Google Lighthouse</td></tr>
+    <tr><td>URL Pengujian</td><td>http://localhost:3000</td></tr>
+    <tr><td>Tanggal Pengujian</td><td>16 Desember 2026</td></tr>
+  </table>
+
+  <h2>Ringkasan Tugas</h2>
+  <p>
+    Module 6 mempelajari dan menerapkan <b>non-functional testing</b>, yaitu pengujian
+    terhadap kualitas operasional aplikasi seperti performa, aksesibilitas, keamanan,
+    maintainability, kompatibilitas, dan usability. Pada Lab Session untuk proyek web,
+    aplikasi diuji menggunakan <b>Pingdom</b> apabila sudah hosted atau <b>Lighthouse</b>
+    apabila masih berjalan secara lokal.
+  </p>
+  <div class="box">
+    Wedlify diuji menggunakan Lighthouse karena aplikasi masih berjalan pada localhost.
+    NIM 202310370311108 termasuk genap, sehingga kegiatan Pre-Lab ditentukan untuk
+    membandingkan I-Lab dan UMM. Pengujian Lab Session dilakukan pada proyek Wedlify.
+  </div>
+
+  <h2>Prosedur Pengujian</h2>
+  <ol>
+    <li>Menjalankan proyek dengan <code>npm run dev</code>.</li>
+    <li>Membuka aplikasi pada <code>http://localhost:3000</code> melalui Google Chrome.</li>
+    <li>Menjalankan Google Lighthouse untuk mode Desktop dan Mobile.</li>
+    <li>Menggunakan kategori Performance sebagai fokus utama.</li>
+    <li>Mencatat skor dan metrik performa yang dihasilkan.</li>
+    <li>Meninjau rekomendasi Lighthouse, bottleneck, dan potensi penghematan aset.</li>
+  </ol>
+
+  <h2>Hasil Pengujian Mobile</h2>
+  <table class="results">
+    <tr><th>Metrik</th><th>Hasil</th></tr>
+    <tr><td>Performance</td><td>55/100</td></tr>
+    <tr><td>Accessibility</td><td>92/100</td></tr>
+    <tr><td>Best Practices</td><td>96/100</td></tr>
+    <tr><td>SEO</td><td>83/100</td></tr>
+    <tr><td>First Contentful Paint</td><td>14.2 detik</td></tr>
+    <tr><td>Largest Contentful Paint</td><td>29.2 detik</td></tr>
+    <tr><td>Speed Index</td><td>14.2 detik</td></tr>
+    <tr><td>Time to Interactive</td><td>29.3 detik</td></tr>
+    <tr><td>Total Blocking Time</td><td>60 ms</td></tr>
+    <tr><td>Cumulative Layout Shift</td><td>0</td></tr>
+    <tr><td>Server Response Time</td><td>10 ms</td></tr>
+  </table>
+
+  <h2>Hasil Pengujian Desktop</h2>
+  <table class="results">
+    <tr><th>Metrik</th><th>Hasil</th></tr>
+    <tr><td>Performance</td><td>63/100</td></tr>
+    <tr><td>Accessibility</td><td>92/100</td></tr>
+    <tr><td>Best Practices</td><td>96/100</td></tr>
+    <tr><td>SEO</td><td>83/100</td></tr>
+    <tr><td>First Contentful Paint</td><td>2.5 detik</td></tr>
+    <tr><td>Largest Contentful Paint</td><td>5.0 detik</td></tr>
+    <tr><td>Speed Index</td><td>2.5 detik</td></tr>
+    <tr><td>Time to Interactive</td><td>5.0 detik</td></tr>
+    <tr><td>Total Blocking Time</td><td>0 ms</td></tr>
+    <tr><td>Cumulative Layout Shift</td><td>0</td></tr>
+    <tr><td>Server Response Time</td><td>10 ms</td></tr>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>Analisis Hasil</h2>
+  <ul>
+    <li>Skor performa Mobile sebesar 55/100 lebih rendah dibanding Desktop sebesar 63/100.</li>
+    <li>Waktu respons server sangat baik, yaitu 10 ms pada kedua mode, sehingga masalah utama terletak pada aset dan rendering klien.</li>
+    <li>Mobile memiliki FCP 14.2 detik, LCP 29.2 detik, dan TTI 29.3 detik. Nilai ini menunjukkan halaman membutuhkan waktu lama untuk menampilkan konten utama dan menjadi interaktif.</li>
+    <li>Lighthouse mengidentifikasi potensi penghematan JavaScript sekitar 1.717 KiB serta sekitar 1.461 KiB JavaScript yang tidak digunakan.</li>
+    <li>Lighthouse mengestimasi potensi penghematan format gambar modern sekitar 4.406 KiB pada mode Mobile dan 4.302 KiB pada Desktop.</li>
+    <li>Nilai CLS 0 menunjukkan tidak terdapat pergeseran layout signifikan.</li>
+    <li>Accessibility 92/100 dan Best Practices 96/100 sudah cukup baik, sedangkan SEO 83/100 masih dapat ditingkatkan.</li>
+  </ul>
+
+  <div class="warning">
+    <b>Kesimpulan performa:</b> Wedlify belum memiliki performa yang memadai pada
+    perangkat Mobile. Prioritas peningkatan adalah pengurangan dan pemisahan bundle
+    JavaScript, optimasi gambar, serta pengurangan aset yang tidak digunakan.
+  </div>
+
+  <h2>Rekomendasi Perbaikan</h2>
+  <ol>
+    <li>Menerapkan code splitting dan lazy loading untuk komponen atau route yang tidak langsung diperlukan.</li>
+    <li>Mengurangi JavaScript yang tidak digunakan dan meminimalkan bundle production.</li>
+    <li>Mengubah gambar ke format modern seperti WebP atau AVIF.</li>
+    <li>Menambahkan atribut ukuran dan menghasilkan variasi gambar sesuai breakpoint.</li>
+    <li>Mengompresi aset dan mengoptimalkan resource yang menyebabkan render blocking.</li>
+    <li>Mengulang pengujian Lighthouse setelah optimasi untuk membandingkan hasil sebelum dan sesudah.</li>
+  </ol>
+
+  <h2>Kesimpulan</h2>
+  <p>
+    Wedlify merespons permintaan dengan cepat, tetapi performa pemuatan halaman,
+    khususnya pada Mobile, masih perlu ditingkatkan. Pengujian berhasil mengidentifikasi
+    bottleneck berupa ukuran dan penggunaan JavaScript, optimasi gambar, serta waktu
+    rendering. Perbaikan terhadap aspek-aspek tersebut diperkirakan dapat meningkatkan
+    skor Lighthouse dan pengalaman pengguna.
+  </p>
+
+  <section class="screenshots">
+    <h2>Bukti Pengujian</h2>
+    <h3>Screenshot Halaman Wedlify - Desktop</h3>
+    <img src="wedlify-desktop.png" alt="Screenshot Wedlify Desktop">
+    <p class="evidence">Gambar 1. Tampilan Wedlify pada viewport desktop.</p>
+
+    <h3>Screenshot Halaman Wedlify - Mobile</h3>
+    <img src="wedlify-mobile.png" alt="Screenshot Wedlify Mobile">
+    <p class="evidence">Gambar 2. Tampilan Wedlify pada viewport mobile.</p>
+  </section>
+
+  <section class="page-break">
+    <h2>Laporan Lighthouse</h2>
+    <h3>Hasil Lighthouse - Mobile</h3>
+    <img src="lighthouse-mobile-evidence.png" alt="Laporan Lighthouse Mobile">
+    <p class="evidence">Gambar 3. Bukti skor Lighthouse mode Mobile.</p>
+
+    <h3>Hasil Lighthouse - Desktop</h3>
+    <img src="lighthouse-desktop-evidence.png" alt="Laporan Lighthouse Desktop">
+    <p class="evidence">Gambar 4. Bukti skor Lighthouse mode Desktop.</p>
+  </section>
+</body>
+</html>
